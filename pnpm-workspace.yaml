@@ -1,3 +1,5 @@
 sideEffectsCache: false
 allowBuilds:
   hugo-bin: true
+minimumReleaseAgeExclude:
+  - hugo-bin@0.169.0

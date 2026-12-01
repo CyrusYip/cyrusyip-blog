@@ -9,8 +9,8 @@ importers:
   .:
     devDependencies:
       hugo-bin:
-        specifier: ^0.167.0
-        version: 0.167.0
+        specifier: ^0.169.0
+        version: 0.169.0
 
 packages:
 
@@ -95,8 +95,8 @@ packages:
       react-native-b4a:
         optional: true
 
-  bare-events@2.9.2:
-    resolution: {integrity: sha512-AIPKioV7/Y/8KfZ3AAhjPJxLLbY49S64Ym5DakZlUg75qQiTgUq9hEJoEwa4eUezPUlXRy/i5NpsKvo9jgKmoA==}
+  bare-events@2.10.0:
+    resolution: {integrity: sha512-YHi04d5ksanuHdQiJQF1uG/2HrogdeCJgW/6TyNMfF6Ixer7lAkY6kMIcEQd2TKODj+7fdLAu8JX0ZKeZB2gJw==}
     peerDependencies:
       bare-abort-controller: '*'
     peerDependenciesMeta:
@@ -141,8 +141,8 @@ packages:
     resolution: {integrity: sha512-lOETlkIeYSJWcbbcvjRKGxVMXJR+8+OQb/mTPbA4ObPMytYIsUbuOE0Jzy60hjARYszq1id0j8KgVhC+WGZVTg==}
     engines: {node: '>=12'}
 
-  cross-spawn@7.0.6:
-    resolution: {integrity: sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==}
+  cross-spawn@7.1.2:
+    resolution: {integrity: sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==}
     engines: {node: '>= 8'}
 
   debug@4.4.3:
@@ -233,8 +233,8 @@ packages:
     resolution: {integrity: sha512-y5jx4isTOKEC5Hu1lswc+IxytGlqDmwF1qJtk9qIS8l1KVxuHO5g522UfmErt1H2pMcH/xq+KiFQUB8aVWIABA==}
     engines: {node: '>=10.19.0'}
 
-  hugo-bin@0.167.0:
-    resolution: {integrity: sha512-1zN+MGVjb6iaWcZSJIfetKwKrUhsIaexWs+eEwAVmgaqfSLB6JM1/emxPFcIAKzsNEEQopNSAuwqT/fcOqQVQA==}
+  hugo-bin@0.169.0:
+    resolution: {integrity: sha512-ihdKK4B2wYyDiH522GBkDWhA/ydCTQXq3NBtyp3fJM5zihPdO5aCJe/USzrPUQbkiyAmKn3gbpoEBI54am6W8g==}
     engines: {node: '>=22.12.0'}
     hasBin: true
 
@@ -436,8 +436,8 @@ packages:
     resolution: {integrity: sha512-75voc/9G4rDIJleOo4jPvN4/YC4GRZrY8yy1uU4lwrB3XEQbWve8zXoO5No4eFrGcTAMYyoY67p8jRQdtA1HbA==}
     engines: {node: '>=12'}
 
-  tinyexec@1.3.1:
-    resolution: {integrity: sha512-GCvB3aoys96IuDFBMcTB46JOR6mdMtAToqwiW8JlWhsoh1mhHi/xn9ss/Dg7N555GiJyEt2qzoG/NHCwM6h1EA==}
+  tinyexec@1.4.0:
+    resolution: {integrity: sha512-PV6lIcJQh57aFeJDwx16JNHmgFRh5xguzallrDW1qe8nAghYgr5MKz2K5k7wEyV/ygZhdnIAP8+HZSarHPBCsg==}
     engines: {node: '>=18'}
 
   token-types@6.2.0:
@@ -463,8 +463,8 @@ packages:
     engines: {node: '>= 8'}
     hasBin: true
 
-  xml-naming@0.3.0:
-    resolution: {integrity: sha512-ghig2TBE/H11aOVgmahA3MhimvkBr6JIYknH/Dhdk10nXwdbIqBJsbfMxpvFPG8bAw77gN29aQWvKpmVoPlvPQ==}
+  xml-naming@0.3.1:
+    resolution: {integrity: sha512-EJ9yNAfjrIz2z7chbVlj4CD3HkPxXNPD6U6LzhKEfIFlRmEHtl7CN6C0qdPGL4hplTuj2wePPgIZN8aklE/2Og==}
     engines: {node: '>=16.0.0'}
 
   yauzl@3.4.0:
@@ -503,7 +503,7 @@ snapshots:
   '@xhmikosr/bin-check@8.3.0':
     dependencies:
       isexe: 4.0.0
-      tinyexec: 1.3.1
+      tinyexec: 1.4.0
 
   '@xhmikosr/bin-wrapper@14.5.2':
     dependencies:
@@ -595,7 +595,7 @@ snapshots:
 
   b4a@1.9.0: {}
 
-  bare-events@2.9.2: {}
+  bare-events@2.10.0: {}
 
   base64-js@1.5.1: {}
 
@@ -635,7 +635,7 @@ snapshots:
 
   convert-hrtime@5.0.0: {}
 
-  cross-spawn@7.0.6:
+  cross-spawn@7.1.2:
     dependencies:
       path-key: 3.1.1
       shebang-command: 2.0.0
@@ -651,13 +651,13 @@ snapshots:
 
   events-universal@1.0.1:
     dependencies:
-      bare-events: 2.9.2
+      bare-events: 2.10.0
     transitivePeerDependencies:
       - bare-abort-controller
 
   execa@8.0.1:
     dependencies:
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       get-stream: 8.0.1
       human-signals: 5.0.0
       is-stream: 3.0.0
@@ -681,7 +681,7 @@ snapshots:
   fast-xml-builder@1.3.2:
     dependencies:
       path-expression-matcher: 1.6.2
-      xml-naming: 0.3.0
+      xml-naming: 0.3.1
 
   fast-xml-parser@5.12.1:
     dependencies:
@@ -690,7 +690,7 @@ snapshots:
       is-unsafe: 2.0.3
       path-expression-matcher: 1.6.2
       strnum: 2.5.1
-      xml-naming: 0.3.0
+      xml-naming: 0.3.1
 
   file-type@21.3.4:
     dependencies:
@@ -749,7 +749,7 @@ snapshots:
       quick-lru: 5.1.1
       resolve-alpn: 1.2.1
 
-  hugo-bin@0.167.0:
+  hugo-bin@0.169.0:
     dependencies:
       '@xhmikosr/bin-wrapper': 14.5.2
       '@xhmikosr/decompress-pkg': 0.1.1
@@ -927,7 +927,7 @@ snapshots:
     dependencies:
       convert-hrtime: 5.0.0
 
-  tinyexec@1.3.1: {}
+  tinyexec@1.4.0: {}
 
   token-types@6.2.0:
     dependencies:
@@ -950,7 +950,7 @@ snapshots:
     dependencies:
       isexe: 2.0.0
 
-  xml-naming@0.3.0: {}
+  xml-naming@0.3.1: {}
 
   yauzl@3.4.0:
     dependencies:
