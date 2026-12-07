@@ -9,8 +9,8 @@ importers:
   .:
     devDependencies:
       hugo-bin:
-        specifier: ^0.169.1
-        version: 0.169.1
+        specifier: ^0.169.2
+        version: 0.169.2
 
 packages:
 
@@ -233,8 +233,8 @@ packages:
     resolution: {integrity: sha512-y5jx4isTOKEC5Hu1lswc+IxytGlqDmwF1qJtk9qIS8l1KVxuHO5g522UfmErt1H2pMcH/xq+KiFQUB8aVWIABA==}
     engines: {node: '>=10.19.0'}
 
-  hugo-bin@0.169.1:
-    resolution: {integrity: sha512-VyQ5xfIM4jiMT6v2+yUPQP25j5SZEOIaid97fo4VCjZ7WD+MVGXQAQlCddqioHxkqVbMfgq0ndp8sPQY/eIipQ==}
+  hugo-bin@0.169.2:
+    resolution: {integrity: sha512-RxOzJwNQK3+jkAsTa6di9hTT+zxMcpPdW8+lQJFHYil4vMfyDjpWgZx9K14QZA1PSX2mGFcd59hi8t8gkIweuQ==}
     engines: {node: '>=22.12.0'}
     hasBin: true
 
@@ -436,8 +436,8 @@ packages:
     resolution: {integrity: sha512-75voc/9G4rDIJleOo4jPvN4/YC4GRZrY8yy1uU4lwrB3XEQbWve8zXoO5No4eFrGcTAMYyoY67p8jRQdtA1HbA==}
     engines: {node: '>=12'}
 
-  tinyexec@1.4.0:
-    resolution: {integrity: sha512-PV6lIcJQh57aFeJDwx16JNHmgFRh5xguzallrDW1qe8nAghYgr5MKz2K5k7wEyV/ygZhdnIAP8+HZSarHPBCsg==}
+  tinyexec@1.5.1:
+    resolution: {integrity: sha512-ncVVchJeBcLMSNzA59tp8kx2Z6KYoQxMexzwWxBAA5NctPBN2iJxAlfRAgIGAnnTCevY3MPO0MA2aPE070LYfw==}
     engines: {node: '>=18'}
 
   token-types@6.2.0:
@@ -503,7 +503,7 @@ snapshots:
   '@xhmikosr/bin-check@8.3.0':
     dependencies:
       isexe: 4.0.0
-      tinyexec: 1.4.0
+      tinyexec: 1.5.1
 
   '@xhmikosr/bin-wrapper@14.5.2':
     dependencies:
@@ -749,7 +749,7 @@ snapshots:
       quick-lru: 5.1.1
       resolve-alpn: 1.2.1
 
-  hugo-bin@0.169.1:
+  hugo-bin@0.169.2:
     dependencies:
       '@xhmikosr/bin-wrapper': 14.5.2
       '@xhmikosr/decompress-pkg': 0.1.1
@@ -928,7 +928,7 @@ snapshots:
     dependencies:
       convert-hrtime: 5.0.0
 
-  tinyexec@1.4.0: {}
+  tinyexec@1.5.1: {}
 
   token-types@6.2.0:
     dependencies:
